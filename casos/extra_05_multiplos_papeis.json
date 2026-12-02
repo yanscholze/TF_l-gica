@@ -1,0 +1,10 @@
+{
+  "papeis": {"lu": ["estagiario", "tecnico"]},
+  "permissoes": [
+    ["estagiario", "ler", "catalogo"],
+    ["tecnico", "editar", "catalogo"]
+  ],
+  "papeis_negados": [
+    ["lu", "coordenador"]
+  ]
+}

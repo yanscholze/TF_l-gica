@@ -1,0 +1,8 @@
+{
+  "permissoes": [
+    ["leitora", "ler", "catalogo"]
+  ],
+  "papeis_possiveis": [
+    ["lia", "leitora"]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "papeis": {"lia": "leitora"},
+  "permissoes": [
+    ["leitora", "ler", "catalogo"]
+  ],
+  "papeis_negados": [
+    ["lia", "leitora"]
+  ]
+}

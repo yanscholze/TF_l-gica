@@ -1,0 +1,11 @@
+{
+  "papeis": {"nina": "curadoria"},
+  "herda": [
+    ["curadoria", "pesquisa"],
+    ["pesquisa", "curadoria"],
+    ["pesquisa", "visitante"]
+  ],
+  "permissoes": [
+    ["visitante", "ler", "catalogo"]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "papeis": {"rui": "supervisor"},
+  "permissoes": [
+    ["supervisor", "aprovar", "emprestimo"]
+  ],
+  "delegacoes": [
+    ["rui", "alice", "aprovar", "emprestimo", 9, 12]
+  ],
+  "pedidos": {"q1": "bia"}
+}

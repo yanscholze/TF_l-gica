@@ -1,0 +1,20 @@
+{
+  "papeis": {"bia": "coordenador", "davi": "tecnico", "edu": "estagiario", "gil": "seguranca"},
+  "herda": [
+    ["coordenador", "tecnico"],
+    ["tecnico", "estagiario"]
+  ],
+  "permissoes": [
+    ["estagiario", "ler", "catalogo"],
+    ["tecnico", "editar", "catalogo"],
+    ["tecnico", "ler", "reserva_tecnica"],
+    ["coordenador", "aprovar", "emprestimo"],
+    ["seguranca", "ler", "reserva_tecnica"]
+  ],
+  "delegacoes": [
+    ["bia", "davi", "aprovar", "emprestimo", 9, 12]
+  ],
+  "pedidos": {"p7": "davi", "p8": "edu"},
+  "horarios": {"reserva_tecnica": [8, 18]},
+  "excecoes_de_horario": ["seguranca"]
+}

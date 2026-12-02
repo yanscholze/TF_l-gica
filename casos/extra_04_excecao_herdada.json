@@ -1,0 +1,10 @@
+{
+  "papeis": {"ison": "chefe_seg", "iva": "vigia"},
+  "herda": [
+    ["chefe_seg", "seguranca"],
+    ["vigia", "seguranca"]
+  ],
+  "permissoes": [
+    ["chefe_seg", "ler", "reserva_tecnica"]
+  ]
+}
